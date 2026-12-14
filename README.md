@@ -1,2 +1,6 @@
-# parking-lot-25S1020009
-Chuong trinh quan ly nha gui xe bang Python (gui xe, xem bai xe, lay xe va tinh phi) - De 03
+﻿# parking-lot-25S1020009
+
+- **Họ và tên:** Trần Lê Hoàng Anh
+- **Mã sinh viên:** 25S1020009
+- **Lớp:** Tin 1A
+- **Mô tả:** Chương trình quản lý nhà gửi xe bằng Python (Đề số 03)

@@ -30,7 +30,10 @@ def lay_xe(bien_so, gio_ra):
         if xe["bien_so"] == bien_so:
             if gio_ra < xe["gio_vao"]:
                 return -1
+            so_gio = gio_ra - xe["gio_vao"]
             phi = GIA_CO_BAN[xe["loai"]]
+            if so_gio > 2:
+                phi += (so_gio - 2) * PHI_MOI_GIO
             bai_xe.pop(i)
             return phi
     return -1

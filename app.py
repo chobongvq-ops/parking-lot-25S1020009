@@ -24,7 +24,16 @@ def xem_bai_xe():
     return cho_trong
 
 def lay_xe(bien_so, gio_ra):
-    pass
+    if not (0 <= gio_ra <= 23):
+        return -1
+    for i, xe in enumerate(bai_xe):
+        if xe["bien_so"] == bien_so:
+            if gio_ra < xe["gio_vao"]:
+                return -1
+            phi = GIA_CO_BAN[xe["loai"]]
+            bai_xe.pop(i)
+            return phi
+    return -1
 
 
 if __name__ == "__main__":

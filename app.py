@@ -5,7 +5,9 @@ GIA_CO_BAN = {"xe_may": 3000, "o_to": 20000}
 bai_xe = []  # mỗi xe: {"bien_so": ..., "loai": ..., "gio_vao": ...}
 
 def gui_xe(bien_so, loai, gio_vao):
-    if loai not in GIA_CO_BAN:
+    if not bien_so or loai not in GIA_CO_BAN:
+        return False
+    if not (0 <= gio_vao <= 23):
         return False
     if len(bai_xe) >= SUC_CHUA:
         return False
@@ -14,7 +16,6 @@ def gui_xe(bien_so, loai, gio_vao):
             return False
     bai_xe.append({"bien_so": bien_so, "loai": loai, "gio_vao": gio_vao})
     return True
-
 
 def xem_bai_xe():
     pass
